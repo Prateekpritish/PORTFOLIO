@@ -26,6 +26,9 @@ function Navbar() {
               Skills
             </li>
             <li className="text-gray-300 hover:text-white transition cursor-pointer">
+              Editing
+            </li>
+            <li className="text-gray-300 hover:text-white transition cursor-pointer">
               About
             </li>
           </ul>
