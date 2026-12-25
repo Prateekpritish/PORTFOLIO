@@ -1,4 +1,4 @@
-import heroimg from "../assets/dpdownload.jpg";
+import pritishImg from "../assets/Pritish.png";
 import x from "../assets/icons/x.png";
 import insta from "../assets/icons/insta.png";
 import linkedin from "../assets/icons/linkedin.png";
@@ -10,7 +10,7 @@ function Hero() {
     <>
       <section className="relative max-w-7xl mx-auto min-h-156 px-3  py-10 overflow-none bg-gray-800  overflow-hidden ">
         <img
-          src={heroimg}
+          src={pritishImg}
           alt="Portrait"
           className="hidden md:block absolute bottom-0 left-1/2 -translate-x-1/2 max-w-6xl max-h-full w-auto object-contain z-0 pointer-events-none"
         />
