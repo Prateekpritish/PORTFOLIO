@@ -1,13 +1,22 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import hamburger from "../assets/icons/hamburger.svg";
 import close from "../assets/icons/close.svg";
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const handlescroll = () => setIsOpen(false);
+    window.addEventListener("scroll", handlescroll, { passive: true });
+
+    return () => window.removeEventListener("scroll", handlescroll);
+  }, [isOpen]);
+
   return (
     <>
-      <header className="relative bg-gray-800 border-b border-slate-800 text-slate-300 min-h-30 flex justify-between items-center mx-auto max-w-7xl px-3">
+      <header className="relative bg-gray-900 md:bg-gray-800 border-b border-slate-800 text-slate-300 min-h-30 flex justify-between items-center mx-auto max-w-7xl px-3">
         <a
           href=""
           className="flex items-center gap-2 text-3xl font-semibold group transition duration-300"

@@ -1,11 +1,11 @@
 import Navbar from "./components/Navbar";
-// import Hero from "./components/Hero";
+import Hero from "./components/Hero";
 
 function App() {
   return (
-    <div className="h-screen overflow-hidden bg-gray-900">
+    <div className="min-h-screen md:h-screen md:overflow-hidden bg-gray-900">
       <Navbar />
-      {/* <Hero /> */}
+      <Hero />
     </div>
   );
 }

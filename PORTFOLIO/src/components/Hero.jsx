@@ -8,11 +8,22 @@ import arrow from "../assets/icons/arrow.png";
 function Hero() {
   return (
     <>
-      <section className="relative max-w-7xl mx-auto min-h-156 px-3  py-10 overflow-none bg-gray-800  overflow-hidden ">
+      <section className="relative max-w-7xl mx-auto min-h-156 px-3 py-4 md:py-10  bg-gray-800  overflow-hidden ">
+        {/* Image portrait for  mobile screen UI */}
+        <div className="md:hidden w-full max-w-full aspect-square   rounded-2xl overflow-hidden  shadow-lg">
+          <img
+            src={pritishImg}
+            alt="Portrait"
+            className=" w-full h-full object-cover object-top mask-b-from-86% mask-b-to-100%"
+          />
+        </div>
+        <hr className="md:hidden w-full border-t border-gray-600 drop-shadow-2xl  " />
+
+        {/* Image portrait for Desktop UI */}
         <img
           src={pritishImg}
           alt="Portrait"
-          className="hidden md:block absolute bottom-0 left-1/2 -translate-x-1/2 max-w-6xl max-h-full w-auto object-contain z-0 pointer-events-none"
+          className="hidden md:block absolute bottom-0 left-1/2 -translate-x-1/2  max-h-full max-w-none w-auto object-contain z-0 pointer-events-none"
         />
 
         <div className="relative z-10 grid grid-cols-1 md:grid-cols-12 items-center gap-8  ">
@@ -66,7 +77,7 @@ function Hero() {
             </a>
             <hr className="border-gray-700 my-7" />
 
-            <div>
+            <div className="md:p-0 pb-8">
               <h2 className="drop-shadow-[0_2px_8px_rgba(0,0,0,0.3)] text-18 font-bold tracking-widest uppercase text-white mb-6">
                 FOLLOW ME
               </h2>
