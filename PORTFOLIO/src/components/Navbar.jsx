@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import hamburger from "../assets/icons/hamburger.svg";
 import close from "../assets/icons/close.svg";
 
-function Navbar() {
+function Navbar({ isEditingOpen, onToggleEditing }) {
   const [isOpen, setIsOpen] = useState(false);
 
   useEffect(() => {
@@ -105,8 +105,33 @@ function Navbar() {
             <li className="text-gray-300 hover:text-white transition cursor-pointer">
               Skills
             </li>
-            <li className="text-gray-300 hover:text-white transition cursor-pointer">
-              Editing
+            <li className="text-gray-300 hover:text-white transition cursor-pointer ">
+              <button
+                type="button"
+                onClick={onToggleEditing}
+                className={`inline-flex items-center gap-1.5 cursor-pointer transition-colors ${
+                  isEditingOpen
+                    ? "text-indigo-400 font-semibold"
+                    : "hover:text-indigo-300"
+                }`}
+              >
+                <span>Editing</span>
+                <svg
+                  className={`w-3.5 h-3.5 transition-transform duration-300 ${
+                    isEditingOpen ? "rotate-180" : "rotate-0"
+                  }`}
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  strokeWidth={2}
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </button>
             </li>
             <li className="text-gray-300 hover:text-white transition cursor-pointer">
               About
