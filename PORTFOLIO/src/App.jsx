@@ -20,7 +20,10 @@ function App() {
             isEditingOpen ? "translate-y-0" : "-translate-y-full"
           }`}
         >
-          <Editing isEditingOpen={isEditingOpen} />
+          <Editing
+            isEditingOpen={isEditingOpen}
+            onClose={() => setIsEditingOpen(false)}
+          />
         </div>
         <Hero />
       </div>
