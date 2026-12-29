@@ -2,6 +2,7 @@ import { useState } from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Editing from "./components/Editing";
+import Agentchat from "./components/Agentchat";
 
 function App() {
   const [isEditingOpen, setIsEditingOpen] = useState(false);
@@ -27,6 +28,7 @@ function App() {
         </div>
         <Hero />
       </div>
+      <Agentchat />
     </div>
   );
 }
